@@ -1,0 +1,193 @@
+2026-04-14 23:10:07 [INF] User profile is available. Using 'C:\Users\msi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-14 23:10:08 [INF] Now listening on: https://localhost:7145
+2026-04-14 23:10:08 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-14 23:10:08 [INF] Hosting environment: Development
+2026-04-14 23:10:08 [INF] Content root path: C:\Users\msi\source\repos\Web Application\Online Store Project
+2026-04-14 23:10:09 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.html - null null
+2026-04-14 23:10:10 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.html - 304 null null 689.6931ms
+2026-04-14 23:10:10 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.css - null null
+2026-04-14 23:10:10 [INF] Request starting HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-14 23:10:10 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/swagger-ui-bundle.js - null null
+2026-04-14 23:10:10 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-14 23:10:10 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/swagger-ui.css - null null
+2026-04-14 23:10:10 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.js - null null
+2026-04-14 23:10:10 [INF] Request starting HTTP/2 GET https://localhost:7145/_vs/browserLink - null null
+2026-04-14 23:10:10 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.js - 304 null null 73.2641ms
+2026-04-14 23:10:10 [INF] Request finished HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - 200 14945 application/javascript; charset=utf-8 105.0729ms
+2026-04-14 23:10:10 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/swagger-ui-standalone-preset.js - 304 null null 121.1018ms
+2026-04-14 23:10:10 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/swagger-ui.css - 304 null null 121.8735ms
+2026-04-14 23:10:10 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.css - 304 null null 121.8134ms
+2026-04-14 23:10:10 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/swagger-ui-bundle.js - 304 null null 122.0455ms
+2026-04-14 23:10:10 [INF] Request finished HTTP/2 GET https://localhost:7145/_vs/browserLink - 200 null text/javascript; charset=UTF-8 298.8035ms
+2026-04-14 23:10:10 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - null null
+2026-04-14 23:10:10 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 185.1059ms
+2026-04-14 23:11:27 [INF] Request starting HTTP/2 POST https://localhost:7145/api/Auth/register - application/json 102
+2026-04-14 23:11:27 [INF] CORS policy execution successful.
+2026-04-14 23:11:27 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-04-14 23:11:27 [INF] AuthenticationScheme: Bearer was challenged.
+2026-04-14 23:11:27 [WRN] Security Alert: Blocked Access. StatusCode=401, UserId=anonymous/invalid-token, Path=/api/Auth/register, IP=::1
+2026-04-14 23:11:27 [INF] Request finished HTTP/2 POST https://localhost:7145/api/Auth/register - 401 0 null 392.4141ms
+2026-04-14 23:11:45 [INF] Request starting HTTP/2 POST https://localhost:7145/api/Auth/register - application/json 102
+2026-04-14 23:11:45 [INF] CORS policy execution successful.
+2026-04-14 23:11:45 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-04-14 23:11:45 [INF] AuthenticationScheme: Bearer was challenged.
+2026-04-14 23:11:45 [WRN] Security Alert: Blocked Access. StatusCode=401, UserId=anonymous/invalid-token, Path=/api/Auth/register, IP=::1
+2026-04-14 23:11:45 [INF] Request finished HTTP/2 POST https://localhost:7145/api/Auth/register - 401 0 null 51.064ms
+2026-04-14 23:12:28 [INF] User profile is available. Using 'C:\Users\msi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-14 23:12:29 [INF] Now listening on: https://localhost:7145
+2026-04-14 23:12:29 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-14 23:12:29 [INF] Hosting environment: Development
+2026-04-14 23:12:29 [INF] Content root path: C:\Users\msi\source\repos\Web Application\Online Store Project
+2026-04-14 23:12:30 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.html - null null
+2026-04-14 23:12:31 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.html - 304 null null 699.2611ms
+2026-04-14 23:12:31 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.css - null null
+2026-04-14 23:12:31 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-14 23:12:31 [INF] Request starting HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-14 23:12:31 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.js - null null
+2026-04-14 23:12:31 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/swagger-ui-bundle.js - null null
+2026-04-14 23:12:31 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.js - 304 null null 70.7166ms
+2026-04-14 23:12:31 [INF] Request starting HTTP/2 GET https://localhost:7145/_vs/browserLink - null null
+2026-04-14 23:12:31 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/swagger-ui.css - null null
+2026-04-14 23:12:31 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/swagger-ui-standalone-preset.js - 304 null null 109.7349ms
+2026-04-14 23:12:31 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.css - 304 null null 110.0586ms
+2026-04-14 23:12:31 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/swagger-ui-bundle.js - 304 null null 112.7561ms
+2026-04-14 23:12:31 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/swagger-ui.css - 304 null null 146.2036ms
+2026-04-14 23:12:31 [INF] Request finished HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - 200 14945 application/javascript; charset=utf-8 110.4631ms
+2026-04-14 23:12:31 [INF] Request finished HTTP/2 GET https://localhost:7145/_vs/browserLink - 200 null text/javascript; charset=UTF-8 243.1476ms
+2026-04-14 23:12:31 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - null null
+2026-04-14 23:12:31 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 188.8452ms
+2026-04-14 23:12:49 [INF] Request starting HTTP/2 POST https://localhost:7145/api/Auth/register - application/json 101
+2026-04-14 23:12:49 [INF] CORS policy execution successful.
+2026-04-14 23:12:49 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-04-14 23:12:49 [INF] AuthenticationScheme: Bearer was challenged.
+2026-04-14 23:12:49 [WRN] Security Alert: Blocked Access. StatusCode=401, UserId=anonymous/invalid-token, Path=/api/Auth/register, IP=::1
+2026-04-14 23:12:49 [INF] Request finished HTTP/2 POST https://localhost:7145/api/Auth/register - 401 0 null 292.8698ms
+2026-04-14 23:15:33 [INF] User profile is available. Using 'C:\Users\msi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-14 23:15:33 [INF] Now listening on: https://localhost:7145
+2026-04-14 23:15:34 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-14 23:15:34 [INF] Hosting environment: Development
+2026-04-14 23:15:34 [INF] Content root path: C:\Users\msi\source\repos\Web Application\Online Store Project
+2026-04-14 23:15:35 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.html - null null
+2026-04-14 23:15:35 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.html - 304 null null 688.5115ms
+2026-04-14 23:15:35 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.js - null null
+2026-04-14 23:15:35 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/swagger-ui-bundle.js - null null
+2026-04-14 23:15:35 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-14 23:15:35 [INF] Request starting HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-14 23:15:35 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.css - null null
+2026-04-14 23:15:35 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/swagger-ui.css - null null
+2026-04-14 23:15:35 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.js - 304 null null 39.5544ms
+2026-04-14 23:15:35 [INF] Request starting HTTP/2 GET https://localhost:7145/_vs/browserLink - null null
+2026-04-14 23:15:36 [INF] Request finished HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - 200 14945 application/javascript; charset=utf-8 148.9667ms
+2026-04-14 23:15:36 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/swagger-ui-standalone-preset.js - 304 null null 161.1546ms
+2026-04-14 23:15:36 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.css - 304 null null 162.4198ms
+2026-04-14 23:15:36 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/swagger-ui-bundle.js - 304 null null 164.6778ms
+2026-04-14 23:15:36 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/swagger-ui.css - 304 null null 162.5043ms
+2026-04-14 23:15:36 [INF] Request finished HTTP/2 GET https://localhost:7145/_vs/browserLink - 200 null text/javascript; charset=UTF-8 305.1033ms
+2026-04-14 23:15:36 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - null null
+2026-04-14 23:15:36 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 214.8347ms
+2026-04-14 23:16:04 [INF] Request starting HTTP/2 POST https://localhost:7145/api/Auth/register - application/json 101
+2026-04-14 23:16:04 [INF] CORS policy execution successful.
+2026-04-14 23:16:04 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Register (Online Store Project)'
+2026-04-14 23:16:04 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(OnlineStore.Shared.DTOs.clsUserRegisterRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-14 23:16:08 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-14 23:16:08 [INF] Executed action Online_Store_Project.Controllers.AuthController.Register (Online Store Project) in 3757.5607ms
+2026-04-14 23:16:08 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Register (Online Store Project)'
+2026-04-14 23:16:08 [INF] Request finished HTTP/2 POST https://localhost:7145/api/Auth/register - 200 null application/json; charset=utf-8 4181.3732ms
+2026-04-14 23:16:26 [INF] Request starting HTTP/2 POST https://localhost:7145/api/Auth/login - application/json 69
+2026-04-14 23:16:26 [INF] CORS policy execution successful.
+2026-04-14 23:16:26 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-04-14 23:16:26 [INF] AuthenticationScheme: Bearer was challenged.
+2026-04-14 23:16:26 [WRN] Security Alert: Blocked Access. StatusCode=401, UserId=anonymous/invalid-token, Path=/api/Auth/login, IP=::1
+2026-04-14 23:16:26 [INF] Request finished HTTP/2 POST https://localhost:7145/api/Auth/login - 401 0 null 110.5468ms
+2026-04-14 23:17:47 [INF] User profile is available. Using 'C:\Users\msi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-14 23:17:48 [INF] Now listening on: https://localhost:7145
+2026-04-14 23:17:48 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-14 23:17:48 [INF] Hosting environment: Development
+2026-04-14 23:17:48 [INF] Content root path: C:\Users\msi\source\repos\Web Application\Online Store Project
+2026-04-14 23:17:49 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.html - null null
+2026-04-14 23:17:50 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.html - 304 null null 659.6589ms
+2026-04-14 23:17:50 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/swagger-ui.css - null null
+2026-04-14 23:17:50 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/swagger-ui-bundle.js - null null
+2026-04-14 23:17:50 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.js - null null
+2026-04-14 23:17:50 [INF] Request starting HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-14 23:17:50 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.css - null null
+2026-04-14 23:17:50 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.js - 304 null null 45.4644ms
+2026-04-14 23:17:50 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-14 23:17:50 [INF] Request finished HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - 200 14945 application/javascript; charset=utf-8 117.4113ms
+2026-04-14 23:17:50 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.css - 304 null null 118.5498ms
+2026-04-14 23:17:50 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/swagger-ui.css - 304 null null 118.7445ms
+2026-04-14 23:17:50 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/swagger-ui-standalone-preset.js - 304 null null 118.2889ms
+2026-04-14 23:17:50 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/swagger-ui-bundle.js - 304 null null 120.3682ms
+2026-04-14 23:17:50 [INF] Request starting HTTP/2 GET https://localhost:7145/_vs/browserLink - null null
+2026-04-14 23:17:50 [INF] Request finished HTTP/2 GET https://localhost:7145/_vs/browserLink - 200 null text/javascript; charset=UTF-8 161.3126ms
+2026-04-14 23:17:51 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - null null
+2026-04-14 23:17:51 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 138.4531ms
+2026-04-14 23:18:11 [INF] Request starting HTTP/2 POST https://localhost:7145/api/Auth/login - application/json 69
+2026-04-14 23:18:11 [INF] CORS policy execution successful.
+2026-04-14 23:18:12 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-14 23:18:12 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-14 23:18:14 [WRN] Failed login attempt (invalid password). Email=louay.abuassaf.dev@gmail.com, IP=::1
+2026-04-14 23:18:14 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-14 23:18:14 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 2700.0283ms
+2026-04-14 23:18:14 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-14 23:18:14 [WRN] Security Alert: Blocked Access. StatusCode=401, UserId=anonymous/invalid-token, Path=/api/Auth/login, IP=::1
+2026-04-14 23:18:14 [INF] Request finished HTTP/2 POST https://localhost:7145/api/Auth/login - 401 null application/json; charset=utf-8 3131.5348ms
+2026-04-14 23:18:28 [INF] Request starting HTTP/2 POST https://localhost:7145/api/Auth/login - application/json 69
+2026-04-14 23:18:28 [INF] CORS policy execution successful.
+2026-04-14 23:18:28 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-14 23:18:28 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-14 23:18:28 [WRN] Failed login attempt (invalid password). Email=louay.abuassaf.dev@gmail.com, IP=::1
+2026-04-14 23:18:28 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-14 23:18:28 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 620.7256ms
+2026-04-14 23:18:28 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-14 23:18:28 [WRN] Security Alert: Blocked Access. StatusCode=401, UserId=anonymous/invalid-token, Path=/api/Auth/login, IP=::1
+2026-04-14 23:18:28 [INF] Request finished HTTP/2 POST https://localhost:7145/api/Auth/login - 401 null application/json; charset=utf-8 669.5145ms
+2026-04-14 23:18:56 [INF] Request starting HTTP/2 POST https://localhost:7145/api/Auth/login - application/json 55
+2026-04-14 23:18:56 [INF] CORS policy execution successful.
+2026-04-14 23:18:56 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-14 23:18:56 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-14 23:18:57 [INF] User logged in successfully. Email=ahmed@gmail.com, IP=::1
+2026-04-14 23:18:57 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`3[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-14 23:18:57 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 761.1298ms
+2026-04-14 23:18:57 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-14 23:18:57 [INF] Request finished HTTP/2 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 803.8669ms
+2026-04-14 23:19:20 [INF] Request starting HTTP/2 POST https://localhost:7145/api/Auth/login - application/json 69
+2026-04-14 23:19:20 [INF] CORS policy execution successful.
+2026-04-14 23:19:20 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-14 23:19:20 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-14 23:19:20 [WRN] Failed login attempt (invalid password). Email=louay.abuassaf.dev@gmail.com, IP=::1
+2026-04-14 23:19:20 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-14 23:19:20 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 583.0858ms
+2026-04-14 23:19:20 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-14 23:19:20 [WRN] Security Alert: Blocked Access. StatusCode=401, UserId=anonymous/invalid-token, Path=/api/Auth/login, IP=::1
+2026-04-14 23:19:20 [INF] Request finished HTTP/2 POST https://localhost:7145/api/Auth/login - 401 null application/json; charset=utf-8 638.4025ms
+2026-04-14 23:19:59 [INF] Request starting HTTP/2 POST https://localhost:7145/api/Auth/register - application/json 86
+2026-04-14 23:19:59 [INF] CORS policy execution successful.
+2026-04-14 23:19:59 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Register (Online Store Project)'
+2026-04-14 23:19:59 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(OnlineStore.Shared.DTOs.clsUserRegisterRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-14 23:19:59 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-14 23:19:59 [INF] Executed action Online_Store_Project.Controllers.AuthController.Register (Online Store Project) in 23.8753ms
+2026-04-14 23:19:59 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Register (Online Store Project)'
+2026-04-14 23:19:59 [INF] Request finished HTTP/2 POST https://localhost:7145/api/Auth/register - 400 null application/json; charset=utf-8 84.8471ms
+2026-04-14 23:20:16 [INF] Request starting HTTP/2 POST https://localhost:7145/api/Auth/register - application/json 89
+2026-04-14 23:20:16 [INF] CORS policy execution successful.
+2026-04-14 23:20:16 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Register (Online Store Project)'
+2026-04-14 23:20:16 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(OnlineStore.Shared.DTOs.clsUserRegisterRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-14 23:20:17 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-14 23:20:17 [INF] Executed action Online_Store_Project.Controllers.AuthController.Register (Online Store Project) in 1198.093ms
+2026-04-14 23:20:17 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Register (Online Store Project)'
+2026-04-14 23:20:17 [INF] Request finished HTTP/2 POST https://localhost:7145/api/Auth/register - 200 null application/json; charset=utf-8 1234.2978ms
+2026-04-14 23:20:34 [INF] Request starting HTTP/2 POST https://localhost:7145/api/Auth/login - application/json 58
+2026-04-14 23:20:34 [INF] CORS policy execution successful.
+2026-04-14 23:20:34 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-14 23:20:34 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-14 23:20:34 [WRN] Failed login attempt (invalid password). Email=anas100@gmail.com, IP=::1
+2026-04-14 23:20:34 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-14 23:20:34 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 590.7554ms
+2026-04-14 23:20:34 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-14 23:20:34 [WRN] Security Alert: Blocked Access. StatusCode=401, UserId=anonymous/invalid-token, Path=/api/Auth/login, IP=::1
+2026-04-14 23:20:34 [INF] Request finished HTTP/2 POST https://localhost:7145/api/Auth/login - 401 null application/json; charset=utf-8 629.3234ms

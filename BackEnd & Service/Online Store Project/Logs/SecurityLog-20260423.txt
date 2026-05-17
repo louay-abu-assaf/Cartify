@@ -1,0 +1,49 @@
+2026-04-23 15:07:06 [INF] User profile is available. Using 'C:\Users\msi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-23 15:07:06 [INF] Now listening on: https://localhost:7145
+2026-04-23 15:07:06 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-23 15:07:06 [INF] Hosting environment: Development
+2026-04-23 15:07:06 [INF] Content root path: C:\Users\msi\source\repos\Web Application\Online Store Project
+2026-04-23 15:07:08 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.html - null null
+2026-04-23 15:07:08 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.html - 200 null text/html;charset=utf-8 294.6717ms
+2026-04-23 15:07:08 [INF] Request starting HTTP/2 GET https://localhost:7145/_vs/browserLink - null null
+2026-04-23 15:07:08 [INF] Request starting HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-23 15:07:09 [INF] Request finished HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - 200 14945 application/javascript; charset=utf-8 43.5377ms
+2026-04-23 15:07:09 [INF] Request finished HTTP/2 GET https://localhost:7145/_vs/browserLink - 200 null text/javascript; charset=UTF-8 74.7071ms
+2026-04-23 15:07:09 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - null null
+2026-04-23 15:07:09 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 60.3678ms
+2026-04-23 15:07:28 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-23 15:07:28 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-23 15:07:28 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-23 15:07:29 [WRN] Failed login attempt (invalid password). Email=louay.dev@gmail.com, IP=::1
+2026-04-23 15:07:29 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-23 15:07:29 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 789.5245ms
+2026-04-23 15:07:29 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-23 15:07:29 [WRN] Security Alert: Blocked Access. StatusCode=401, UserId=anonymous/invalid-token, Path=/api/Auth/login, IP=::1
+2026-04-23 15:07:29 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 401 null application/json; charset=utf-8 909.9836ms
+2026-04-23 15:07:39 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-23 15:07:39 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-23 15:07:39 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-23 15:07:39 [INF] User logged in successfully. Email=louay.dev@gmail.com, IP=::1
+2026-04-23 15:07:39 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsLoginResponse'.
+2026-04-23 15:07:39 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 186.4306ms
+2026-04-23 15:07:39 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-23 15:07:39 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 196.5985ms
+2026-04-23 15:07:39 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Products/All - null null
+2026-04-23 15:07:39 [INF] Executing endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-23 15:07:39 [INF] Route matched with {action = "GetAllProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts(Int32, Int32) on controller Online_Store_Project.Controllers.ProductsController (Online Store Project).
+2026-04-23 15:07:39 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsPagedResult`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsProductResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-23 15:07:39 [INF] Executed action Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project) in 23.189ms
+2026-04-23 15:07:39 [INF] Executed endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-23 15:07:39 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Products/All - 200 null application/json; charset=utf-8 78.2654ms
+2026-04-23 15:07:40 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-23 15:07:40 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-23 15:07:40 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-23 15:07:40 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-23 15:07:40 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 62.1141ms
+2026-04-23 15:07:40 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 80.7015ms
+2026-04-23 15:07:40 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-23 15:07:40 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-23 15:07:40 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-23 15:07:40 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 5.8323ms
+2026-04-23 15:07:40 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-23 15:07:40 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 7.2914ms

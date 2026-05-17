@@ -1,0 +1,21 @@
+## Visual Studio User Settings and Cache
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build Outputs (Compiled files)
+[Bb]in/
+[Oo]bj/
+[Log]/
+
+## Packages loaded via NuGet
+packages/
+*.nuget.props
+*.nuget.targets
+
+## OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini

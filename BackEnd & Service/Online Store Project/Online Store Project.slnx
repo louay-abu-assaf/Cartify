@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../Cartify.NotificationService/Cartify.NotificationService.csproj" Id="478f6db7-1520-4b7c-be51-72958dd66e9a" />
+  <Project Path="../Online Store - Contracts Layer/Online Store - Contracts Layer.csproj" Id="90de8d57-d4d8-4f8e-929c-77a5cfdabb22" />
+  <Project Path="../Online Store-Buisness Tire/Online Store-Buisness Tire.csproj" />
+  <Project Path="../Online Store-DataAccess Tire/Online Store-DataAccess Tire.csproj" />
+  <Project Path="Online Store Project.csproj" />
+</Solution>

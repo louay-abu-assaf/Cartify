@@ -1,0 +1,789 @@
+2026-04-26 19:05:51 [INF] User profile is available. Using 'C:\Users\msi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-26 19:05:52 [INF] Now listening on: https://localhost:7145
+2026-04-26 19:05:52 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 19:05:52 [INF] Hosting environment: Development
+2026-04-26 19:05:52 [INF] Content root path: C:\Users\msi\source\repos\Web Application\Online Store Project
+2026-04-26 19:05:56 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.html - null null
+2026-04-26 19:05:57 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.html - 200 null text/html;charset=utf-8 1134.5339ms
+2026-04-26 19:05:57 [INF] Request starting HTTP/2 GET https://localhost:7145/_vs/browserLink - null null
+2026-04-26 19:05:57 [INF] Request starting HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 19:05:57 [INF] Request finished HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - 200 14945 application/javascript; charset=utf-8 42.9085ms
+2026-04-26 19:05:57 [INF] Request finished HTTP/2 GET https://localhost:7145/_vs/browserLink - 200 null text/javascript; charset=UTF-8 174.5726ms
+2026-04-26 19:05:57 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - null null
+2026-04-26 19:05:58 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 198.7396ms
+2026-04-26 19:06:05 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 19:06:06 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 19:06:06 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 19:06:08 [WRN] Failed login attempt (invalid password). Email=louay.dev@gmail.com, IP=::1
+2026-04-26 19:06:08 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 19:06:08 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 2661.782ms
+2026-04-26 19:06:08 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 19:06:08 [WRN] Security Alert: Blocked Access. StatusCode=401, UserId=anonymous/invalid-token, Path=/api/Auth/login, IP=::1
+2026-04-26 19:06:08 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 401 null application/json; charset=utf-8 3124.7819ms
+2026-04-26 19:06:14 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 19:06:14 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 19:06:14 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 19:06:15 [INF] User logged in successfully. Email=louay.dev@gmail.com, IP=::1
+2026-04-26 19:06:15 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsLoginResponse'.
+2026-04-26 19:06:15 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 813.7167ms
+2026-04-26 19:06:15 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 19:06:15 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 847.1688ms
+2026-04-26 19:06:16 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Products/All - null null
+2026-04-26 19:06:16 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - null null
+2026-04-26 19:06:16 [INF] Executing endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 19:06:16 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:06:16 [INF] Route matched with {action = "GetAllProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts(Int32, Int32) on controller Online_Store_Project.Controllers.ProductsController (Online Store Project).
+2026-04-26 19:06:16 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 19:06:16 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsPagedResult`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsProductResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:06:16 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:06:16 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 116.7512ms
+2026-04-26 19:06:16 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:06:16 [INF] Executed action Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project) in 135.5274ms
+2026-04-26 19:06:16 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - 200 null application/json; charset=utf-8 344.0425ms
+2026-04-26 19:06:16 [INF] Executed endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 19:06:16 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Products/All - 200 null application/json; charset=utf-8 396.631ms
+2026-04-26 19:06:17 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:06:17 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:06:17 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:06:17 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:06:17 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 92.2716ms
+2026-04-26 19:06:17 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 95.3141ms
+2026-04-26 19:06:17 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 19:06:17 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 19:06:17 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 16.8592ms
+2026-04-26 19:06:17 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:06:17 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:06:17 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 17.9667ms
+2026-04-26 19:06:17 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 19:06:17 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 19:06:17 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 13.4285ms
+2026-04-26 19:06:17 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:06:17 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:06:17 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 13.7702ms
+2026-04-26 19:06:30 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - null null
+2026-04-26 19:06:30 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:06:30 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 19:06:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:06:30 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 9.8927ms
+2026-04-26 19:06:30 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:06:30 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - 200 null application/json; charset=utf-8 32.637ms
+2026-04-26 19:06:30 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:06:30 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:06:30 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 17.2726ms
+2026-04-26 19:06:30 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:06:30 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:06:30 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 11.1023ms
+2026-04-26 19:06:34 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - null null
+2026-04-26 19:06:34 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:06:34 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 19:06:34 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:06:34 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 18.4519ms
+2026-04-26 19:06:34 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:06:34 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - 200 null application/json; charset=utf-8 41.884ms
+2026-04-26 19:06:34 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:06:34 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:06:34 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 15.7667ms
+2026-04-26 19:06:34 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:06:34 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:06:34 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 13.1347ms
+2026-04-26 19:06:36 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - null null
+2026-04-26 19:06:36 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:06:36 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 19:06:36 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:06:36 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 10.3934ms
+2026-04-26 19:06:36 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:06:36 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - 200 null application/json; charset=utf-8 35.38ms
+2026-04-26 19:06:36 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:06:36 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:06:36 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 12.8549ms
+2026-04-26 19:06:36 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:06:36 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:06:36 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 10.5489ms
+2026-04-26 19:06:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - null null
+2026-04-26 19:06:37 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:06:37 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 19:06:37 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:06:37 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 12.722ms
+2026-04-26 19:06:37 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:06:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - 200 null application/json; charset=utf-8 46.0581ms
+2026-04-26 19:06:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:06:37 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:06:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 15.3574ms
+2026-04-26 19:06:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:06:37 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:06:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 13.1767ms
+2026-04-26 19:08:10 [INF] User profile is available. Using 'C:\Users\msi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-26 19:08:11 [INF] Now listening on: https://localhost:7145
+2026-04-26 19:08:11 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 19:08:11 [INF] Hosting environment: Development
+2026-04-26 19:08:11 [INF] Content root path: C:\Users\msi\source\repos\Web Application\Online Store Project
+2026-04-26 19:08:11 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.html - null null
+2026-04-26 19:08:12 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.html - 200 null text/html;charset=utf-8 780.3296ms
+2026-04-26 19:08:12 [INF] Request starting HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 19:08:12 [INF] Request starting HTTP/2 GET https://localhost:7145/_vs/browserLink - null null
+2026-04-26 19:08:12 [INF] Request finished HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - 200 14945 application/javascript; charset=utf-8 35.516ms
+2026-04-26 19:08:12 [INF] Request finished HTTP/2 GET https://localhost:7145/_vs/browserLink - 200 null text/javascript; charset=UTF-8 148.5132ms
+2026-04-26 19:08:12 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - null null
+2026-04-26 19:08:13 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 215.472ms
+2026-04-26 19:19:54 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 19:19:54 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 19:19:54 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 19:19:56 [WRN] Failed login attempt (email not found). Email=loauy.dev@gmail.com, IP=::1
+2026-04-26 19:19:56 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 19:19:56 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 1491.8503ms
+2026-04-26 19:19:56 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 19:19:56 [WRN] Security Alert: Blocked Access. StatusCode=401, UserId=anonymous/invalid-token, Path=/api/Auth/login, IP=::1
+2026-04-26 19:19:56 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 401 null application/json; charset=utf-8 1957.8561ms
+2026-04-26 19:20:03 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 19:20:03 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 19:20:03 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 19:20:03 [WRN] Failed login attempt (email not found). Email=loauy.dev@gmail.com, IP=::1
+2026-04-26 19:20:03 [INF] Executing UnauthorizedObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 19:20:03 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 44.4375ms
+2026-04-26 19:20:03 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 19:20:03 [WRN] Security Alert: Blocked Access. StatusCode=401, UserId=anonymous/invalid-token, Path=/api/Auth/login, IP=::1
+2026-04-26 19:20:03 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 401 null application/json; charset=utf-8 133.9739ms
+2026-04-26 19:20:12 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 19:20:12 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 19:20:12 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 19:20:13 [INF] User logged in successfully. Email=louay.dev@gmail.com, IP=::1
+2026-04-26 19:20:13 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsLoginResponse'.
+2026-04-26 19:20:13 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 1008.6476ms
+2026-04-26 19:20:13 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 19:20:13 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 1047.8961ms
+2026-04-26 19:20:13 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Products/All - null null
+2026-04-26 19:20:13 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - null null
+2026-04-26 19:20:13 [INF] Executing endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 19:20:13 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:20:13 [INF] Route matched with {action = "GetAllProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts(Int32, Int32) on controller Online_Store_Project.Controllers.ProductsController (Online Store Project).
+2026-04-26 19:20:13 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 19:20:13 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsPagedResult`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsProductResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:20:13 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:20:13 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 122.2906ms
+2026-04-26 19:20:13 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:20:13 [INF] Executed action Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project) in 135.6838ms
+2026-04-26 19:20:13 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - 200 null application/json; charset=utf-8 308.4623ms
+2026-04-26 19:20:13 [INF] Executed endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 19:20:13 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Products/All - 200 null application/json; charset=utf-8 347.6096ms
+2026-04-26 19:20:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:20:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:20:14 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:20:14 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:20:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 170.2263ms
+2026-04-26 19:20:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 188.8278ms
+2026-04-26 19:20:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 19:20:14 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 19:20:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 15.695ms
+2026-04-26 19:20:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:20:14 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:20:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 17.496ms
+2026-04-26 19:20:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 19:20:14 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 19:20:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 15.6645ms
+2026-04-26 19:20:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:20:14 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:20:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 16.7336ms
+2026-04-26 19:20:17 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - null null
+2026-04-26 19:20:17 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:20:17 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 19:20:17 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:20:17 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 17.5251ms
+2026-04-26 19:20:17 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:20:17 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - 200 null application/json; charset=utf-8 51.5304ms
+2026-04-26 19:20:17 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:20:17 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:20:17 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 14.0348ms
+2026-04-26 19:20:17 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:20:17 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:20:17 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 12.4366ms
+2026-04-26 19:20:21 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - null null
+2026-04-26 19:20:21 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:20:21 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 19:20:21 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:20:21 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 25.2578ms
+2026-04-26 19:20:21 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:20:21 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - 200 null application/json; charset=utf-8 49.3346ms
+2026-04-26 19:20:21 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:20:21 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:20:21 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 12.3248ms
+2026-04-26 19:20:21 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:20:21 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:20:21 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 12.0525ms
+2026-04-26 19:25:30 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 19:25:30 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 19:25:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 19:25:30 [INF] User logged in successfully. Email=louay.dev@gmail.com, IP=::1
+2026-04-26 19:25:30 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsLoginResponse'.
+2026-04-26 19:25:30 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 628.4164ms
+2026-04-26 19:25:30 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 19:25:30 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 656.5589ms
+2026-04-26 19:25:31 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Products/All - null null
+2026-04-26 19:25:31 [INF] Executing endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 19:25:31 [INF] Route matched with {action = "GetAllProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts(Int32, Int32) on controller Online_Store_Project.Controllers.ProductsController (Online Store Project).
+2026-04-26 19:25:31 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsPagedResult`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsProductResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:25:31 [INF] Executed action Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project) in 97.3748ms
+2026-04-26 19:25:31 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - null null
+2026-04-26 19:25:31 [INF] Executed endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 19:25:31 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:25:31 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Products/All - 200 null application/json; charset=utf-8 140.5185ms
+2026-04-26 19:25:31 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 19:25:31 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:25:31 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 21.1376ms
+2026-04-26 19:25:31 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:25:31 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - 200 null application/json; charset=utf-8 54.5179ms
+2026-04-26 19:25:31 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 19:25:31 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 19:25:31 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 18.2736ms
+2026-04-26 19:25:31 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:25:31 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:25:31 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 17.3015ms
+2026-04-26 19:25:31 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 19:25:32 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 19:25:32 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 16.8969ms
+2026-04-26 19:25:32 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:25:32 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:25:32 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 14.7629ms
+2026-04-26 19:25:32 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:25:32 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:25:32 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 14.5895ms
+2026-04-26 19:25:32 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:25:32 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:25:32 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 12.4069ms
+2026-04-26 19:39:45 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Cart/Add - application/json; charset=utf-8 null
+2026-04-26 19:39:45 [INF] Executing endpoint 'ShoppingCartController.AddToCart (Online Store Project)'
+2026-04-26 19:39:45 [INF] Route matched with {action = "AddToCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddToCart(ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemRequest) on controller ShoppingCartController (Online Store Project).
+2026-04-26 19:39:45 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 19:39:45 [INF] Executed action ShoppingCartController.AddToCart (Online Store Project) in 128.6579ms
+2026-04-26 19:39:45 [INF] Executed endpoint 'ShoppingCartController.AddToCart (Online Store Project)'
+2026-04-26 19:39:45 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Cart/Add - 200 null application/json; charset=utf-8 172.1577ms
+2026-04-26 19:39:45 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - null null
+2026-04-26 19:39:45 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:39:45 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 19:39:45 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:39:45 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 14.7363ms
+2026-04-26 19:39:45 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:39:45 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - 200 null application/json; charset=utf-8 43.5323ms
+2026-04-26 19:39:45 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:39:45 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:39:45 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:39:45 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:39:45 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 61.0093ms
+2026-04-26 19:39:45 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 39.378ms
+2026-04-26 19:39:48 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - null null
+2026-04-26 19:39:48 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:39:48 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 19:39:48 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 19:39:48 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 7.4795ms
+2026-04-26 19:39:48 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 19:39:48 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/9 - 200 null application/json; charset=utf-8 25.1859ms
+2026-04-26 19:39:48 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 19:39:48 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 19:39:48 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 13.6031ms
+2026-04-26 19:39:48 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 19:39:48 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 19:39:48 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 13.5863ms
+2026-04-26 20:05:31 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 20:05:31 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 20:05:31 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 20:05:31 [INF] User logged in successfully. Email=laith10@gmail.com, IP=::1
+2026-04-26 20:05:31 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsLoginResponse'.
+2026-04-26 20:05:31 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 652.8619ms
+2026-04-26 20:05:31 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 20:05:31 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 679.5138ms
+2026-04-26 20:05:32 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Products/All - null null
+2026-04-26 20:05:32 [INF] Executing endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 20:05:32 [INF] Route matched with {action = "GetAllProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts(Int32, Int32) on controller Online_Store_Project.Controllers.ProductsController (Online Store Project).
+2026-04-26 20:05:32 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsPagedResult`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsProductResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:05:32 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 20:05:32 [INF] Executed action Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project) in 69.2693ms
+2026-04-26 20:05:32 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:05:32 [INF] Executed endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 20:05:32 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:05:32 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Products/All - 200 null application/json; charset=utf-8 94.3765ms
+2026-04-26 20:05:32 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:05:32 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 12.3501ms
+2026-04-26 20:05:32 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:05:32 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 33.5813ms
+2026-04-26 20:05:32 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 20:05:32 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 20:05:32 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 22.0453ms
+2026-04-26 20:05:32 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 20:05:32 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 20:05:32 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 17.3561ms
+2026-04-26 20:05:32 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 20:05:32 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 20:05:32 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 19.5485ms
+2026-04-26 20:05:32 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 20:05:32 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 20:05:32 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 14.8313ms
+2026-04-26 20:05:34 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 20:05:34 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:05:34 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:05:34 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:05:34 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 11.6693ms
+2026-04-26 20:05:34 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:05:34 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 34.7331ms
+2026-04-26 20:05:39 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 20:05:39 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:05:39 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:05:39 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:05:39 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 11.3798ms
+2026-04-26 20:05:39 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:05:39 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 32.9205ms
+2026-04-26 20:05:43 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Cart/Add - application/json; charset=utf-8 null
+2026-04-26 20:05:43 [INF] Executing endpoint 'ShoppingCartController.AddToCart (Online Store Project)'
+2026-04-26 20:05:43 [INF] Route matched with {action = "AddToCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddToCart(ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemRequest) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:05:43 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 20:05:43 [INF] Executed action ShoppingCartController.AddToCart (Online Store Project) in 13.4323ms
+2026-04-26 20:05:43 [INF] Executed endpoint 'ShoppingCartController.AddToCart (Online Store Project)'
+2026-04-26 20:05:43 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Cart/Add - 200 null application/json; charset=utf-8 36.1104ms
+2026-04-26 20:05:43 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 20:05:43 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:05:43 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:05:43 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:05:43 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 11.6409ms
+2026-04-26 20:05:43 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:05:43 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 34.3122ms
+2026-04-26 20:05:43 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 20:05:43 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 20:05:43 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 19.2122ms
+2026-04-26 20:05:47 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 20:05:47 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:05:47 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:05:47 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:05:47 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 7.1399ms
+2026-04-26 20:05:47 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:05:47 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 26.3374ms
+2026-04-26 20:05:47 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 20:05:47 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 20:05:47 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 18.4069ms
+2026-04-26 20:05:53 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 20:05:53 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:05:53 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:05:53 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:05:53 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 10.5241ms
+2026-04-26 20:05:53 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:05:53 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 38.1925ms
+2026-04-26 20:05:53 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 20:05:53 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 20:05:53 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 13.1097ms
+2026-04-26 20:08:36 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 20:08:36 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 20:08:36 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 20:08:37 [INF] User logged in successfully. Email=laith10@gmail.com, IP=::1
+2026-04-26 20:08:37 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsLoginResponse'.
+2026-04-26 20:08:37 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 604.6788ms
+2026-04-26 20:08:37 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 20:08:37 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 634.8873ms
+2026-04-26 20:08:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Products/All - null null
+2026-04-26 20:08:37 [INF] Executing endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 20:08:37 [INF] Route matched with {action = "GetAllProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts(Int32, Int32) on controller Online_Store_Project.Controllers.ProductsController (Online Store Project).
+2026-04-26 20:08:37 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsPagedResult`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsProductResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:08:37 [INF] Executed action Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project) in 20.7266ms
+2026-04-26 20:08:37 [INF] Executed endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 20:08:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Products/All - 200 null application/json; charset=utf-8 59.4416ms
+2026-04-26 20:08:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 20:08:37 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:08:37 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:08:37 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:08:37 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 16.9688ms
+2026-04-26 20:08:37 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:08:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 51.5025ms
+2026-04-26 20:08:38 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 20:08:38 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 20:08:38 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 17.9441ms
+2026-04-26 20:08:38 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 20:08:38 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 20:08:38 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 20.1119ms
+2026-04-26 20:08:38 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 20:08:38 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 20:08:38 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 18.1301ms
+2026-04-26 20:08:38 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 20:08:38 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 20:08:38 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 16.9969ms
+2026-04-26 20:08:38 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 20:08:38 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 20:08:38 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 17.2786ms
+2026-04-26 20:08:41 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Cart/Add - application/json; charset=utf-8 null
+2026-04-26 20:08:41 [INF] Executing endpoint 'ShoppingCartController.AddToCart (Online Store Project)'
+2026-04-26 20:08:41 [INF] Route matched with {action = "AddToCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddToCart(ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemRequest) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:08:41 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 20:08:41 [INF] Executed action ShoppingCartController.AddToCart (Online Store Project) in 28.5226ms
+2026-04-26 20:08:41 [INF] Executed endpoint 'ShoppingCartController.AddToCart (Online Store Project)'
+2026-04-26 20:08:41 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Cart/Add - 200 null application/json; charset=utf-8 53.5829ms
+2026-04-26 20:08:41 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 20:08:41 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:08:41 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:08:41 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:08:41 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 15.536ms
+2026-04-26 20:08:41 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:08:41 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 34.8459ms
+2026-04-26 20:08:41 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 20:08:41 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 20:08:41 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 13.7431ms
+2026-04-26 20:09:18 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 20:09:18 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:09:18 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:09:18 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:09:18 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 19.3031ms
+2026-04-26 20:09:18 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:09:18 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 38.9889ms
+2026-04-26 20:09:18 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 20:09:18 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 20:09:18 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 32.4484ms
+2026-04-26 20:17:10 [INF] User profile is available. Using 'C:\Users\msi\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-26 20:17:11 [INF] Now listening on: https://localhost:7145
+2026-04-26 20:17:11 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-26 20:17:11 [INF] Hosting environment: Development
+2026-04-26 20:17:11 [INF] Content root path: C:\Users\msi\source\repos\Web Application\Online Store Project
+2026-04-26 20:17:12 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/index.html - null null
+2026-04-26 20:17:13 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/index.html - 200 null text/html;charset=utf-8 856.8318ms
+2026-04-26 20:17:13 [INF] Request starting HTTP/2 GET https://localhost:7145/_vs/browserLink - null null
+2026-04-26 20:17:13 [INF] Request starting HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-26 20:17:13 [INF] Request finished HTTP/2 GET https://localhost:7145/_framework/aspnetcore-browser-refresh.js - 200 14945 application/javascript; charset=utf-8 32.9767ms
+2026-04-26 20:17:13 [INF] Request finished HTTP/2 GET https://localhost:7145/_vs/browserLink - 200 null text/javascript; charset=UTF-8 115.9647ms
+2026-04-26 20:17:13 [INF] Request starting HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - null null
+2026-04-26 20:17:13 [INF] Request finished HTTP/2 GET https://localhost:7145/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 189.1507ms
+2026-04-26 20:17:34 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 20:17:34 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 20:17:34 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 20:17:37 [INF] User logged in successfully. Email=laith10@gmail.com, IP=::1
+2026-04-26 20:17:37 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsLoginResponse'.
+2026-04-26 20:17:37 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 2584.8233ms
+2026-04-26 20:17:37 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 20:17:37 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 2978.3819ms
+2026-04-26 20:17:38 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Products/All - null null
+2026-04-26 20:17:38 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 20:17:38 [INF] Executing endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 20:17:38 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:17:38 [INF] Route matched with {action = "GetAllProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts(Int32, Int32) on controller Online_Store_Project.Controllers.ProductsController (Online Store Project).
+2026-04-26 20:17:38 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:17:38 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsPagedResult`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsProductResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:17:38 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:17:38 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 89.964ms
+2026-04-26 20:17:38 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:17:38 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 297.1545ms
+2026-04-26 20:17:38 [INF] Executed action Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project) in 115.2719ms
+2026-04-26 20:17:38 [INF] Executed endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 20:17:38 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Products/All - 200 null application/json; charset=utf-8 347.1657ms
+2026-04-26 20:17:38 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 20:17:38 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 20:17:38 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 69.6564ms
+2026-04-26 20:17:39 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 20:17:39 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 20:17:39 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 16.4314ms
+2026-04-26 20:17:39 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 20:17:39 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 20:17:39 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 12.7443ms
+2026-04-26 20:17:39 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 20:17:39 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 20:17:39 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 17.4786ms
+2026-04-26 20:17:39 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 20:17:39 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 20:17:39 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 16.9868ms
+2026-04-26 20:17:44 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 20:17:44 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:17:44 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 20:17:44 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 20:17:44 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 18.6942ms
+2026-04-26 20:17:44 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 20:17:44 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 47.4054ms
+2026-04-26 20:17:44 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 20:17:44 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 20:17:44 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 11.9376ms
+2026-04-26 23:37:13 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 23:37:13 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 23:37:13 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 23:37:14 [INF] User logged in successfully. Email=laith10@gmail.com, IP=::1
+2026-04-26 23:37:14 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsLoginResponse'.
+2026-04-26 23:37:14 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 347.0961ms
+2026-04-26 23:37:14 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 23:37:14 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 375.1747ms
+2026-04-26 23:37:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Products/All - null null
+2026-04-26 23:37:14 [INF] Executing endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 23:37:14 [INF] Route matched with {action = "GetAllProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts(Int32, Int32) on controller Online_Store_Project.Controllers.ProductsController (Online Store Project).
+2026-04-26 23:37:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:37:14 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:37:14 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:37:14 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsPagedResult`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsProductResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:37:14 [INF] Executed action Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project) in 14.7916ms
+2026-04-26 23:37:14 [INF] Executed endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 23:37:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Products/All - 200 null application/json; charset=utf-8 24.4618ms
+2026-04-26 23:37:14 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:37:14 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 12.8482ms
+2026-04-26 23:37:14 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:37:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 20.034ms
+2026-04-26 23:37:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:37:14 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:37:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 11.8765ms
+2026-04-26 23:37:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:37:14 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:37:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 8.2384ms
+2026-04-26 23:37:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 23:37:14 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 23:37:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 4.8272ms
+2026-04-26 23:37:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:37:14 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:37:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 3.6037ms
+2026-04-26 23:37:14 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 23:37:14 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 23:37:14 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 4.0884ms
+2026-04-26 23:37:16 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:37:16 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:37:16 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:37:16 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:37:16 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 3.5188ms
+2026-04-26 23:37:16 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:37:16 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 8.9407ms
+2026-04-26 23:37:16 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:37:16 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:37:16 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 3.7305ms
+2026-04-26 23:41:10 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 23:41:10 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 23:41:10 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 23:41:11 [INF] User logged in successfully. Email=laith10@gmail.com, IP=::1
+2026-04-26 23:41:11 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsLoginResponse'.
+2026-04-26 23:41:11 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 190.1759ms
+2026-04-26 23:41:11 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 23:41:11 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 197.0163ms
+2026-04-26 23:41:11 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Products/All - null null
+2026-04-26 23:41:11 [INF] Executing endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 23:41:11 [INF] Route matched with {action = "GetAllProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts(Int32, Int32) on controller Online_Store_Project.Controllers.ProductsController (Online Store Project).
+2026-04-26 23:41:11 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsPagedResult`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsProductResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:41:11 [INF] Executed action Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project) in 5.9156ms
+2026-04-26 23:41:11 [INF] Executed endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 23:41:11 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Products/All - 200 null application/json; charset=utf-8 12.5367ms
+2026-04-26 23:41:11 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:41:11 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:41:11 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:41:11 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:41:11 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 9.7903ms
+2026-04-26 23:41:11 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:41:11 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 17.1083ms
+2026-04-26 23:41:11 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:41:11 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:41:11 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 3.7151ms
+2026-04-26 23:41:11 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:41:11 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:41:11 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 3.9735ms
+2026-04-26 23:41:11 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 23:41:11 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 23:41:11 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 3.602ms
+2026-04-26 23:41:11 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:41:11 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:41:11 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 3.2028ms
+2026-04-26 23:41:11 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 23:41:11 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 23:41:11 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 3.3675ms
+2026-04-26 23:41:12 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:41:12 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:41:12 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:41:12 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:41:12 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 2.6433ms
+2026-04-26 23:41:12 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:41:12 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 7.3477ms
+2026-04-26 23:41:12 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:41:12 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:41:12 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 6.0818ms
+2026-04-26 23:41:19 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:41:19 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:41:19 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:41:19 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:41:19 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 2.7225ms
+2026-04-26 23:41:19 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:41:19 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 8.7929ms
+2026-04-26 23:41:19 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:41:19 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:41:19 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 3.6063ms
+2026-04-26 23:41:23 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Cart/Add - application/json; charset=utf-8 null
+2026-04-26 23:41:23 [INF] Executing endpoint 'ShoppingCartController.AddToCart (Online Store Project)'
+2026-04-26 23:41:23 [INF] Route matched with {action = "AddToCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddToCart(ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemRequest) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:41:23 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-26 23:41:23 [INF] Executed action ShoppingCartController.AddToCart (Online Store Project) in 32.064ms
+2026-04-26 23:41:23 [INF] Executed endpoint 'ShoppingCartController.AddToCart (Online Store Project)'
+2026-04-26 23:41:23 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Cart/Add - 200 null application/json; charset=utf-8 46.7182ms
+2026-04-26 23:41:23 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:41:23 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:41:23 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:41:23 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:41:23 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 3.0977ms
+2026-04-26 23:41:23 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:41:23 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 9.0517ms
+2026-04-26 23:41:23 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:41:23 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:41:23 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 3.118ms
+2026-04-26 23:41:23 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:41:23 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:41:23 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 2.8186ms
+2026-04-26 23:41:27 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:41:27 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:41:27 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:41:27 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:41:27 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 2.8125ms
+2026-04-26 23:41:27 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:41:27 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 8.377ms
+2026-04-26 23:41:27 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:41:27 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:41:27 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 3.3979ms
+2026-04-26 23:41:27 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:41:27 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:41:27 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 3.582ms
+2026-04-26 23:49:36 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 23:49:36 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 23:49:36 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 23:49:36 [INF] User logged in successfully. Email=laith10@gmail.com, IP=::1
+2026-04-26 23:49:36 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsLoginResponse'.
+2026-04-26 23:49:36 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 139.0759ms
+2026-04-26 23:49:36 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 23:49:36 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 146.5903ms
+2026-04-26 23:49:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Products/All - null null
+2026-04-26 23:49:37 [INF] Executing endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 23:49:37 [INF] Route matched with {action = "GetAllProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts(Int32, Int32) on controller Online_Store_Project.Controllers.ProductsController (Online Store Project).
+2026-04-26 23:49:37 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsPagedResult`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsProductResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:49:37 [INF] Executed action Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project) in 11.0307ms
+2026-04-26 23:49:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:49:37 [INF] Executed endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 23:49:37 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:49:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Products/All - 200 null application/json; charset=utf-8 26.211ms
+2026-04-26 23:49:37 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:49:37 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:49:37 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 3.0467ms
+2026-04-26 23:49:37 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:49:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 11.9853ms
+2026-04-26 23:49:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:49:37 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:49:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 3.5481ms
+2026-04-26 23:49:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 23:49:37 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 23:49:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 8.2917ms
+2026-04-26 23:49:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:49:37 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:49:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 3.1236ms
+2026-04-26 23:49:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 23:49:37 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 23:49:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 3.9453ms
+2026-04-26 23:49:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:49:37 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:49:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 4.1265ms
+2026-04-26 23:49:37 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:49:37 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:49:37 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 3.7205ms
+2026-04-26 23:49:38 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:49:38 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:49:38 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:49:38 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:49:38 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 2.9282ms
+2026-04-26 23:49:38 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:49:38 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 7.6845ms
+2026-04-26 23:49:38 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:49:38 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:49:38 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 3.7536ms
+2026-04-26 23:49:38 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:49:38 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:49:38 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 3.5031ms
+2026-04-26 23:51:03 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 23:51:03 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 23:51:03 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 23:51:03 [INF] User logged in successfully. Email=laith10@gmail.com, IP=::1
+2026-04-26 23:51:03 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsLoginResponse'.
+2026-04-26 23:51:03 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 171.4881ms
+2026-04-26 23:51:03 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 23:51:03 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 180.3381ms
+2026-04-26 23:51:03 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Products/All - null null
+2026-04-26 23:51:03 [INF] Executing endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 23:51:03 [INF] Route matched with {action = "GetAllProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts(Int32, Int32) on controller Online_Store_Project.Controllers.ProductsController (Online Store Project).
+2026-04-26 23:51:03 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsPagedResult`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsProductResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:51:03 [INF] Executed action Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project) in 4.7221ms
+2026-04-26 23:51:03 [INF] Executed endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 23:51:03 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Products/All - 200 null application/json; charset=utf-8 10.483ms
+2026-04-26 23:51:03 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:51:03 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:51:03 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:51:03 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:51:03 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 4.8617ms
+2026-04-26 23:51:03 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:51:03 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 11.6649ms
+2026-04-26 23:51:03 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:51:03 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:51:03 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:51:03 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:51:03 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 8.8966ms
+2026-04-26 23:51:03 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 13.7411ms
+2026-04-26 23:51:03 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:51:03 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:51:03 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 3.6192ms
+2026-04-26 23:51:03 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 23:51:03 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 23:51:03 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 3.2638ms
+2026-04-26 23:51:03 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:51:03 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:51:03 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 3.1787ms
+2026-04-26 23:51:03 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 23:51:03 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 23:51:03 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 3.2564ms
+2026-04-26 23:51:05 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:51:05 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:51:05 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:51:05 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:51:05 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 2.9554ms
+2026-04-26 23:51:05 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:51:05 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 7.9882ms
+2026-04-26 23:51:05 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:51:05 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:51:05 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 3.8833ms
+2026-04-26 23:51:05 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:51:05 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:51:05 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 4.2372ms
+2026-04-26 23:59:20 [INF] Request starting HTTP/1.1 POST https://localhost:7145/api/Auth/login - application/json; charset=utf-8 null
+2026-04-26 23:59:20 [INF] Executing endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 23:59:20 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Online_Store_Project.DOTs.Auth.LoginRequest) on controller Online_Store_Project.Controllers.AuthController (Online Store Project).
+2026-04-26 23:59:20 [INF] User logged in successfully. Email=laith10@gmail.com, IP=::1
+2026-04-26 23:59:20 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsLoginResponse'.
+2026-04-26 23:59:20 [INF] Executed action Online_Store_Project.Controllers.AuthController.Login (Online Store Project) in 157.0987ms
+2026-04-26 23:59:20 [INF] Executed endpoint 'Online_Store_Project.Controllers.AuthController.Login (Online Store Project)'
+2026-04-26 23:59:20 [INF] Request finished HTTP/1.1 POST https://localhost:7145/api/Auth/login - 200 null application/json; charset=utf-8 163.6617ms
+2026-04-26 23:59:21 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Products/All - null null
+2026-04-26 23:59:21 [INF] Executing endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 23:59:21 [INF] Route matched with {action = "GetAllProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllProducts(Int32, Int32) on controller Online_Store_Project.Controllers.ProductsController (Online Store Project).
+2026-04-26 23:59:21 [INF] Executing OkObjectResult, writing value of type 'ContractsLayer.OnlineStore.Shared.DTOs.clsPagedResult`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsProductResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:59:21 [INF] Executed action Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project) in 4.324ms
+2026-04-26 23:59:21 [INF] Executed endpoint 'Online_Store_Project.Controllers.ProductsController.GetAllProducts (Online Store Project)'
+2026-04-26 23:59:21 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Products/All - 200 null application/json; charset=utf-8 14.545ms
+2026-04-26 23:59:21 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:59:21 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:59:21 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:59:21 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:59:21 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 5.2252ms
+2026-04-26 23:59:21 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:59:21 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 13.9747ms
+2026-04-26 23:59:21 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:59:21 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:59:21 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:59:21 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:59:21 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 5.3959ms
+2026-04-26 23:59:21 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 6.145ms
+2026-04-26 23:59:21 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:59:21 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:59:21 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 12.2464ms
+2026-04-26 23:59:21 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - null null
+2026-04-26 23:59:21 [INF] Sending file. Request path: '/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg'
+2026-04-26 23:59:21 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/0c0fb977-ddac-40e7-8f1a-7f9405fd4dc4.jpg - 200 38801 image/jpeg 3.8498ms
+2026-04-26 23:59:21 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:59:21 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:59:21 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 3.0632ms
+2026-04-26 23:59:21 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - null null
+2026-04-26 23:59:21 [INF] Sending file. Request path: '/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\74da43c6-5b9b-419b-a293-f72821041ad6.jpg'
+2026-04-26 23:59:21 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/74da43c6-5b9b-419b-a293-f72821041ad6.jpg - 200 19386 image/jpeg 3.6463ms
+2026-04-26 23:59:50 [INF] Request starting HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - null null
+2026-04-26 23:59:50 [INF] Executing endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:59:50 [INF] Route matched with {action = "GetMyCart", controller = "ShoppingCart"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetMyCart(Int32) on controller ShoppingCartController (Online Store Project).
+2026-04-26 23:59:50 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ContractsLayer.OnlineStore.Shared.DTOs.clsCartItemResponse, Online Store - Contracts Layer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-26 23:59:50 [INF] Executed action ShoppingCartController.GetMyCart (Online Store Project) in 6.2376ms
+2026-04-26 23:59:50 [INF] Executed endpoint 'ShoppingCartController.GetMyCart (Online Store Project)'
+2026-04-26 23:59:50 [INF] Request finished HTTP/1.1 GET https://localhost:7145/api/Cart/MyCart/11 - 200 null application/json; charset=utf-8 12.9628ms
+2026-04-26 23:59:50 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - null null
+2026-04-26 23:59:50 [INF] Sending file. Request path: '/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\267411cc-e3f3-4601-9f59-72c169d7005b.jpg'
+2026-04-26 23:59:50 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/267411cc-e3f3-4601-9f59-72c169d7005b.jpg - 200 24848 image/jpeg 14.6855ms
+2026-04-26 23:59:50 [INF] Request starting HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - null null
+2026-04-26 23:59:50 [INF] Sending file. Request path: '/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'. Physical path: 'C:\Users\msi\source\repos\Web Application\Online Store Project\wwwroot\Online_Store_Images\fbe16682-3eb0-44dd-8141-49528f69faaa.jpg'
+2026-04-26 23:59:50 [INF] Request finished HTTP/1.1 GET https://localhost:7145/Online_Store_Images/fbe16682-3eb0-44dd-8141-49528f69faaa.jpg - 200 47702 image/jpeg 3.5885ms
