@@ -9,7 +9,7 @@
 The system is split into two main independent components running under a **Monorepo** structure, ensuring strict separation of concerns (SoC):
 
 1. **Cartify.Frontend (WinForms Client):** A robust desktop management dashboard utilizing Role-Based Access Control (RBAC) to provide distinct interfaces for Administrators and Customers.
-2. **Cartify.Backend (Web API & Services):** A layered backend built on a strict **3-Tier Architecture** pattern:
+2. **Cartify.Backend (Web API & Services):** A layered backend built on a strict **N-Tier Architecture** pattern:
    * **Presentation Layer (API):** Exposes clean RESTful endpoints to handle client requests.
    * **Business Logic Layer (BLL):** Enforces business workflows, validations, and state evaluations.
    * **Data Access Layer (DAL):** Manages raw database interactions utilizing highly-optimized **ADO.NET** and Stored Procedures for maximum performance control.
@@ -42,11 +42,11 @@ To guarantee high availability and prevent the user interface from freezing duri
 ## 🛠️ Tech Stack
 
 * **Language:** C#
-* **Frameworks:** .NET Ecosystem (.NET Core / .NET Framework 4.7.2)
+* **Frameworks:** .NET Ecosystem (.NET 8)
 * **Database:** Microsoft SQL Server
 * **Data Access:** ADO.NET & Stored Procedures
 * **Network & Protocols:** REST API, SMTP Client (SSL/TLS)
-* **Architecture Patterns:** 3-Tier Architecture, Dependency Injection (DI), Background Hosted Services (Microservices pattern)
+* **Architecture Patterns:** N-Tier Architecture, Dependency Injection (DI), Background Hosted Services (Microservices pattern)
 
 ---
 
